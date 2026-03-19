@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - CargoLink</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <script defer src="../../assets/js/script.js"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <nav class="bg-gray-900 bg-opacity-90 fixed w-full z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-blue-400">CargoLink</h1>
+            <div class="space-x-6 hidden md:block">
+                <a href="../../../index.html" class="hover:text-blue-400">Home</a>
+                <a href="../about/about.html" class="hover:text-blue-400">About</a>
+                <a href="../contact/contact.html" class="hover:text-blue-400">Contact</a>
+                <a href="../signin/signin.html" class="hover:text-blue-400">Sign In</a>
+                <a href="./signup.html" class="hover:text-blue-400">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+    <section class="pt-32 flex justify-center items-center min-h-screen">
+        <form class="bg-gray-800 p-8 rounded w-96 shadow-lg">
+            <h2 class="text-3xl mb-4 text-center">Create Account</h2>
+            <input type="text" placeholder="Full Name" class="w-full mb-3 p-2 bg-gray-700 rounded">
+            <input type="email" placeholder="Email" class="w-full mb-3 p-2 bg-gray-700 rounded">
+            <input type="password" placeholder="Password" class="w-full mb-3 p-2 bg-gray-700 rounded">
+            <button class="btn w-full mt-3">Register Now</button>
+            <p class="mt-4 text-center">
+                Already have an account?
+                <a href="../signin/signin.html" class="text-blue-400">Sign in</a>
+            </p>
+        </form>
+    </section>
+
+    <footer class="bg-gray-900 text-center p-6 border-t border-gray-700">
+        <p>© 2026 CargoLink | Logistics Solutions</p>
+    </footer>
+
+</body>
+</html>

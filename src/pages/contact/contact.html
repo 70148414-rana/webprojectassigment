@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - CargoLink</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/flowbite@1.6.5/dist/flowbite.min.js"></script>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <script defer src="../../assets/js/script.js"></script>
+</head>
+
+<body class="bg-gray-900 text-white">
+    <nav class="bg-gray-900 bg-opacity-90 fixed w-full z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold text-blue-400">CargoLink</h1>
+            <div class="space-x-6 hidden md:block">
+                <a href="../../../index.html" class="hover:text-blue-400">Home</a>
+                <a href="../about/about.html" class="hover:text-blue-400">About</a>
+                <a href="./contact.html" class="hover:text-blue-400">Contact</a>
+                <a href="../signin/signin.html" class="hover:text-blue-400">Sign In</a>
+                <a href="../signup/signup.html" class="hover:text-blue-400">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+    <section class="pt-24 px-8 max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d" class="rounded">
+        <form action="https://formspree.io/f/mqeywozg" method="POST" class="bg-white/5 backdrop-blur-xl p-8 rounded-3xl border border-white/10">
+            <div class="mb-4">
+                <label class="text-gray-400 text-sm">Full Name</label>
+                <input type="text" id="name" name="name" required class="w-full bg-black/50 border border-zinc-700 rounded-xl p-3 text-white">
+            </div>
+            <div class="mb-4">
+                <label class="text-gray-400 text-sm">Email Address</label>
+                <input type="email" id="email" name="email" required class="w-full bg-black/50 border border-zinc-700 rounded-xl p-3 text-white">
+            </div>
+            <div class="mb-6">
+                <label class="text-gray-400 text-sm">Message</label>
+                <textarea name="message" id="message" rows="4" class="w-full bg-black/50 border border-zinc-700 rounded-xl p-3 text-white"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-yellow-400 text-black font-bold py-4 rounded-xl hover:bg-yellow-300">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <footer class="bg-gray-900 text-center p-6 border-t border-gray-700 mt-10">
+        <p>© 2026 CargoLink</p>
+    </footer>
+
+</body>
+</html>
